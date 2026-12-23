@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://lucasdecebal.github.io/kernova/"><strong>Voir le site</strong></a> ·
   <a href="#démarrage"><strong>Lancer le projet</strong></a> ·
   <a href="#tests"><strong>Tests</strong></a> ·
   <a href="#architecture"><strong>Architecture</strong></a> ·
